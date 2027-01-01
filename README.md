@@ -4,6 +4,12 @@
 
 Welcome to my personal developer portfolio.
 
+## Portfolio Preview
+
+![HAROON IU DEV Portfolio](images/portfolio-preview.jpeg)
+
+[Visit Live Website](https://haroono2.github.io/haroon-iu-dev/)
+
 ## About
 I am a Software Engineering student interested in software development, Python, artificial intelligence, machine learning, and web technologies.
 
